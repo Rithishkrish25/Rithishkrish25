@@ -4,10 +4,10 @@
 
 *Building full-stack web applications and AI products that solve real problems.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-View_Live-101B2D?style=for-the-badge&logo=vercel&logoColor=55C6B5)](https://portfolio-pheonix17.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-101B2D?style=for-the-badge&logo=linkedin&logoColor=55C6B5)](https://www.linkedin.com/in/rithish-krishna-dev/)
-[![Resume](https://img.shields.io/badge/Resume-Download-101B2D?style=for-the-badge&logo=readthedocs&logoColor=D4A96A)](https://portfolio-pheonix17.vercel.app/resume.pdf)
-[![Email](https://img.shields.io/badge/Email-Contact-101B2D?style=for-the-badge&logo=gmail&logoColor=D4A96A)](mailto:vkrithish25@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_Live-1D3557?style=for-the-badge&logo=vercel&logoColor=55C6B5)](https://portfolio-pheonix17.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1D3557?style=for-the-badge&logo=linkedin&logoColor=55C6B5)](https://www.linkedin.com/in/rithish-krishna-dev/)
+[![Resume](https://img.shields.io/badge/Resume-Download-1D3557?style=for-the-badge&logo=readthedocs&logoColor=D4A96A)](https://portfolio-pheonix17.vercel.app/resume.pdf)
+[![Email](https://img.shields.io/badge/Email-Contact-1D3557?style=for-the-badge&logo=gmail&logoColor=D4A96A)](mailto:vkrithish25@gmail.com)
 
 **About** · **What I Do** · **Tech Stack** · **Projects** · **Experience** · **Achievements** · **Education** · **Contact**
 
@@ -41,39 +41,39 @@ I'm seeking **Full Stack Development / AI Engineering internships** where I can 
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-101B2D?style=for-the-badge&logo=python&logoColor=55C6B5)
-![TypeScript](https://img.shields.io/badge/TypeScript-101B2D?style=for-the-badge&logo=typescript&logoColor=55C6B5)
-![JavaScript](https://img.shields.io/badge/JavaScript-101B2D?style=for-the-badge&logo=javascript&logoColor=D4A96A)
-![SQL](https://img.shields.io/badge/SQL-101B2D?style=for-the-badge&logo=postgresql&logoColor=55C6B5)
+![Python](https://img.shields.io/badge/Python-1D3557?style=for-the-badge&logo=python&logoColor=55C6B5)
+![TypeScript](https://img.shields.io/badge/TypeScript-1D3557?style=for-the-badge&logo=typescript&logoColor=55C6B5)
+![JavaScript](https://img.shields.io/badge/JavaScript-1D3557?style=for-the-badge&logo=javascript&logoColor=D4A96A)
+![SQL](https://img.shields.io/badge/SQL-1D3557?style=for-the-badge&logo=postgresql&logoColor=55C6B5)
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-101B2D?style=for-the-badge&logo=react&logoColor=55C6B5)
-![Next.js](https://img.shields.io/badge/Next.js-101B2D?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-101B2D?style=for-the-badge&logo=tailwindcss&logoColor=55C6B5)
-![Three.js](https://img.shields.io/badge/Three.js-101B2D?style=for-the-badge&logo=threedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-1D3557?style=for-the-badge&logo=react&logoColor=55C6B5)
+![Next.js](https://img.shields.io/badge/Next.js-1D3557?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1D3557?style=for-the-badge&logo=tailwindcss&logoColor=55C6B5)
+![Three.js](https://img.shields.io/badge/Three.js-1D3557?style=for-the-badge&logo=threedotjs&logoColor=white)
 
 **Backend & Database**
 
-![Node.js](https://img.shields.io/badge/Node.js-101B2D?style=for-the-badge&logo=nodedotjs&logoColor=55C6B5)
-![Express](https://img.shields.io/badge/Express-101B2D?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-101B2D?style=for-the-badge&logo=fastapi&logoColor=55C6B5)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-101B2D?style=for-the-badge&logo=postgresql&logoColor=55C6B5)
+![Node.js](https://img.shields.io/badge/Node.js-1D3557?style=for-the-badge&logo=nodedotjs&logoColor=55C6B5)
+![Express](https://img.shields.io/badge/Express-1D3557?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-1D3557?style=for-the-badge&logo=fastapi&logoColor=55C6B5)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1D3557?style=for-the-badge&logo=postgresql&logoColor=55C6B5)
 
 **AI / GenAI**
 
-![LangGraph](https://img.shields.io/badge/LangGraph-101B2D?style=for-the-badge&logo=langchain&logoColor=55C6B5)
-![RAG](https://img.shields.io/badge/RAG-101B2D?style=for-the-badge&logoColor=D4A96A)
-![Gemini API](https://img.shields.io/badge/Gemini_API-101B2D?style=for-the-badge&logo=googlegemini&logoColor=55C6B5)
-![Ollama](https://img.shields.io/badge/Ollama-101B2D?style=for-the-badge&logo=ollama&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-101B2D?style=for-the-badge&logoColor=D4A96A)
+![LangGraph](https://img.shields.io/badge/LangGraph-1D3557?style=for-the-badge&logo=langchain&logoColor=55C6B5)
+![RAG](https://img.shields.io/badge/RAG-1D3557?style=for-the-badge&logoColor=D4A96A)
+![Gemini API](https://img.shields.io/badge/Gemini_API-1D3557?style=for-the-badge&logo=googlegemini&logoColor=55C6B5)
+![Ollama](https://img.shields.io/badge/Ollama-1D3557?style=for-the-badge&logo=ollama&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-1D3557?style=for-the-badge&logoColor=D4A96A)
 
 **Tools**
 
-![Git](https://img.shields.io/badge/Git-101B2D?style=for-the-badge&logo=git&logoColor=D4A96A)
-![GitHub](https://img.shields.io/badge/GitHub-101B2D?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-101B2D?style=for-the-badge&logo=visualstudiocode&logoColor=55C6B5)
-![Vercel](https://img.shields.io/badge/Vercel-101B2D?style=for-the-badge&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-1D3557?style=for-the-badge&logo=git&logoColor=D4A96A)
+![GitHub](https://img.shields.io/badge/GitHub-1D3557?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-1D3557?style=for-the-badge&logo=visualstudiocode&logoColor=55C6B5)
+![Vercel](https://img.shields.io/badge/Vercel-1D3557?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
 
@@ -128,8 +128,8 @@ Four-week virtual internship in Python programming and problem solving.
 
 <div align="center">
 
-<img src="https://github-readme-stats-fast.vercel.app/api?username=Rithishkrish25&show_icons=true&theme=tokyonight&hide_border=true&bg_color=101B2D&title_color=55C6B5&icon_color=D4A96A&text_color=C9D1D9" alt="GitHub stats" height="165"/>
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Rithishkrish25&layout=compact&theme=tokyonight&hide_border=true&bg_color=101B2D&title_color=55C6B5&text_color=C9D1D9" alt="Top languages" height="165"/>
+<img src="https://github-readme-stats-fast.vercel.app/api?username=Rithishkrish25&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1D3557&title_color=55C6B5&icon_color=D4A96A&text_color=C9D1D9" alt="GitHub stats" height="165"/>
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Rithishkrish25&layout=compact&theme=tokyonight&hide_border=true&bg_color=1D3557&title_color=55C6B5&text_color=C9D1D9" alt="Top languages" height="165"/>
 
 </div>
 
@@ -139,9 +139,9 @@ Four-week virtual internship in Python programming and problem solving.
 
 **Have an internship, project or idea? Let's build something people remember.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-101B2D?style=for-the-badge&logo=vercel&logoColor=55C6B5)](https://portfolio-pheonix17.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-101B2D?style=for-the-badge&logo=linkedin&logoColor=55C6B5)](https://www.linkedin.com/in/rithish-krishna-dev/)
-[![Email](https://img.shields.io/badge/Email-101B2D?style=for-the-badge&logo=gmail&logoColor=D4A96A)](mailto:vkrithish25@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1D3557?style=for-the-badge&logo=vercel&logoColor=55C6B5)](https://portfolio-pheonix17.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1D3557?style=for-the-badge&logo=linkedin&logoColor=55C6B5)](https://www.linkedin.com/in/rithish-krishna-dev/)
+[![Email](https://img.shields.io/badge/Email-1D3557?style=for-the-badge&logo=gmail&logoColor=D4A96A)](mailto:vkrithish25@gmail.com)
 
 <div align="center">
 
