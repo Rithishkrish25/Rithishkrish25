@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1120"/><stop offset="0.55" stop-color="#101B2D"/><stop offset="1" stop-color="#0E2A33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#55C6B5"/><stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.05">
+    <path d="M820 300 L1040 0"/><path d="M880 300 L1100 0"/><path d="M940 300 L1160 0"/><path d="M1000 300 L1220 0"/>
+  </g>
+  <circle cx="1080" cy="40" r="150" fill="#55C6B5" fill-opacity="0.08"/>
+  <rect x="70" y="62" width="54" height="5" fill="#D4A96A"/>
+  <text x="70" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#F8FAFC" letter-spacing="1">RITHISH KRISHNA A</text>
+  <text x="72" y="172" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="29" font-weight="600" fill="url(#accent)">Full Stack Developer · AI Engineer</text>
+  <text x="72" y="214" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#A9BCD3">React · Next.js · TypeScript · LangGraph · RAG</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#E2EEF8">
+    <rect x="70" y="236" width="212" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.06" stroke="#55C6B5" stroke-opacity="0.55"/>
+    <text x="176" y="261" text-anchor="middle">Open to Internships</text>
+    <rect x="296" y="236" width="150" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.06" stroke="#55C6B5" stroke-opacity="0.55"/>
+    <text x="371" y="261" text-anchor="middle">4 Internships</text>
+    <rect x="460" y="236" width="128" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.06" stroke="#55C6B5" stroke-opacity="0.55"/>
+    <text x="524" y="261" text-anchor="middle">5 Projects</text>
+  </g>
+  <text x="1065" y="262" font-family="Consolas, monospace" font-size="54" font-weight="700" fill="#D4A96A" fill-opacity="0.75">&lt;/&gt;</text>
+</svg>
