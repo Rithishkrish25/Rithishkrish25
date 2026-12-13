@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0A1120"/><stop offset="0.55" stop-color="#101B2D"/><stop offset="1" stop-color="#0E2A33"/>
+      <stop offset="0" stop-color="#16324F"/><stop offset="0.55" stop-color="#1D3557"/><stop offset="1" stop-color="#134E4A"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#55C6B5"/><stop offset="1" stop-color="#38BDF8"/>
